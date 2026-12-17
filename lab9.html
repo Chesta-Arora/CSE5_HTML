@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+         .container{
+             /* height: 100vh; */
+            /* display: flex;  */
+            /* gap: 1rem; */
+            /* justified for vertically */
+            /* justify-content: center; 
+            align-items: center;*/
+            /* flex-wrap: wrap;  */
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap :2rem
+        }
+        .card{
+            /* display: flex;
+            flex-direction: column;
+            border: 2px solid brown;
+            padding: 15px;
+            /*  for curve */
+            border-radius: 1rem; 
+        }
+        img{
+            width: 10rem;
+            height:10rem;
+            /* for gap  */
+            border-radius: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <!--main container  -->
+    <main class="container">
+        <!-- Card 1 -->
+       <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVmnUlmV74OelgANwFeHjZ8wBbAVqCFHYwxGUdfRM4H4I62rF3F5Lt-HY&s=10" alt="product">
+        <h2>Product 1</h2>
+        <p>Durable and stylish for daily use</p>
+        <p>&#8377; 799</p>
+       </div>
+       <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVmnUlmV74OelgANwFeHjZ8wBbAVqCFHYwxGUdfRM4H4I62rF3F5Lt-HY&s=10" alt="product">
+        <h2>Product 2</h2>
+        <p>Durable and stylish for daily use</p>
+        <p>&#8377; 799</p>
+       </div>
+       <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVmnUlmV74OelgANwFeHjZ8wBbAVqCFHYwxGUdfRM4H4I62rF3F5Lt-HY&s=10" alt="product">
+        <h2>Product 3</h2>
+        <p>Durable and stylish for daily use</p>
+        <p>&#8377; 799</p>
+       </div>
+       <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVmnUlmV74OelgANwFeHjZ8wBbAVqCFHYwxGUdfRM4H4I62rF3F5Lt-HY&s=10" alt="product">
+        <h2>Product 4</h2>
+        <p>Durable and stylish for daily use</p>
+        <p>&#8377; 799</p>
+       </div>
+    </main>
+
+    
+</body>
+</html>
